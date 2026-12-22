@@ -23,3 +23,13 @@ body {
     height: 24px;
     fill: #000;
 }
+
+.ip-box {
+    margin: 12px auto;
+    padding: 10px 16px;
+    max-width: 640px;
+    background: rgba(255,255,255,0.82);
+    border: 1px solid #999;
+    text-align: left;
+}
+.ip-box p { margin: 6px 0; }

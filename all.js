@@ -67,3 +67,18 @@ document.getElementById('toggle-button').addEventListener('click', function() {
 document.getElementById("qp").onclick = () => {
     document.documentElement.requestFullscreen();
 };
+
+
+(function () {
+    if (window.__xwTracked) return;
+    try {
+        var body = new URLSearchParams();
+        body.set('path', location.pathname);
+        fetch('./track.php', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+            body: body.toString(),
+            keepalive: true
+        });
+    } catch (e) {}
+})();
